@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Predict Credit Risk | FinCredit AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="prediction-page">
+
+        <div class="prediction-card">
+
+            <h1>
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Credit Risk Prediction
+
+            </h1>
+
+            <p>
+
+                Fill in the applicant details below.
+
+            </p>
+
+            <form id="predictionForm">
+
+                <!-- Age -->
+
+                <div class="form-group">
+
+                    <label>Age</label>
+
+                    <input
+                        type="number"
+                        id="person_age"
+                        required>
+
+                </div>
+
+                <!-- Income -->
+
+                <div class="form-group">
+
+                    <label>Annual Income</label>
+
+                    <input
+                        type="number"
+                        id="person_income"
+                        required>
+
+                </div>
+
+                <!-- Home Ownership -->
+
+                <div class="form-group">
+
+                    <label>Home Ownership</label>
+
+                    <select id="person_home_ownership">
+
+                        <option value="0">Rent</option>
+
+                        <option value="1">Own</option>
+
+                        <option value="2">Mortgage</option>
+
+                        <option value="3">Other</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Employment Length -->
+
+                <div class="form-group">
+
+                    <label>Employment Length (Years)</label>
+
+                    <input
+                        type="number"
+                        step="0.1"
+                        id="person_emp_length"
+                        required>
+
+                </div>
+
+                <!-- Loan Intent -->
+
+                <div class="form-group">
+
+                    <label>Loan Purpose</label>
+
+                    <select id="loan_intent">
+
+                        <option value="0">Education</option>
+
+                        <option value="1">Medical</option>
+
+                        <option value="2">Personal</option>
+
+                        <option value="3">Venture</option>
+
+                        <option value="4">Home Improvement</option>
+
+                        <option value="5">Debt Consolidation</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Loan Grade -->
+
+                <div class="form-group">
+
+                    <label>Loan Grade</label>
+
+                    <select id="loan_grade">
+
+                        <option value="0">A</option>
+
+                        <option value="1">B</option>
+
+                        <option value="2">C</option>
+
+                        <option value="3">D</option>
+
+                        <option value="4">E</option>
+
+                        <option value="5">F</option>
+
+                        <option value="6">G</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Loan Amount -->
+
+                <div class="form-group">
+
+                    <label>Loan Amount</label>
+
+                    <input
+                        type="number"
+                        id="loan_amnt"
+                        required>
+
+                </div>
+
+                <!-- Interest Rate -->
+
+                <div class="form-group">
+
+                    <label>Interest Rate (%)</label>
+
+                    <input
+                        type="number"
+                        step="0.01"
+                        id="loan_int_rate"
+                        required>
+
+                </div>
+
+                <!-- Loan Percent Income -->
+
+                <div class="form-group">
+
+                    <label>Loan Percent Income</label>
+
+                    <input
+                        type="number"
+                        step="0.01"
+                        id="loan_percent_income"
+                        required>
+
+                </div>
+
+                <!-- Previous Default -->
+
+                <div class="form-group">
+
+                    <label>Previous Default</label>
+
+                    <select id="cb_person_default_on_file">
+
+                        <option value="0">No</option>
+
+                        <option value="1">Yes</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Credit History -->
+
+                <div class="form-group">
+
+                    <label>Credit History Length</label>
+
+                    <input
+                        type="number"
+                        id="cb_person_cred_hist_length"
+                        required>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="predict-btn">
+
+                    <i class="fa-solid fa-brain"></i>
+
+                    Predict Credit Risk
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/predict.js"></script>
+
+</body>
+
+</html>
